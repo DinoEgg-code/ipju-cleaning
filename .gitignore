@@ -42,3 +42,9 @@ next-env.d.ts
 # agent runtime
 .gjc/
 .omc/
+
+# local design and agent notes
+insane-design/
+AGENTS.md
+CLAUDE.md
+src/lib/*.test-manual.mjs
